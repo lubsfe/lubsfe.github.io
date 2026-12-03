@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucas Freires de Almeida | Economics & Data Science</title>
+    <meta name="description" content="Portfolio of Lucas Freires de Almeida — Cross-border macroeconomic modeling, econometrics, NLP, and data engineering in Python, R, and SQL." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<!-- Navigation -->
+<header class="site-header">
+    <div class="container nav-container">
+        <a href="#top" class="brand">Lucas Freires</a>
+        <nav aria-label="Primary Navigation">
+            <ul class="nav-links">
+                <li><a href="#projects">Research &amp; Projects</a></li>
+                <li><a href="#stack">Technical Stack</a></li>
+                <li><a href="#about">Background</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <p class="eyebrow">Economics &amp; Data Science &bull; Lake Forest College ’27</p>
+                <h1>Empirical macroeconomics, econometrics, and live-data engineering.</h1>
+                <p class="lead">
+                    I build modular analytical pipelines in <strong>Python</strong>, <strong>R</strong>, and <strong>SQL</strong>—connecting directly to official central bank and statistical APIs (FRED, Banco Central do Brasil, World Bank) to model cross-border policy transmission, FX dynamics, and labor markets.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Explore US–Brazil Macro Suite</a>
+                    <a href="assets/Lucas_Freires_Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Download Resume (PDF)</a>
+                </div>
+            </div>
+
+            <aside class="hero-metrics" aria-label="Portfolio Highlights">
+                <div class="metric-card">
+                    <span class="metric-value">26,195</span>
+                    <span class="metric-label">Live API observations ingested across 16 US &amp; Brazil macro series</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-value">5 / 5</span>
+                    <span class="metric-label">End-to-end econometric, NLP, ML &amp; SQL warehouse modules</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-value">3 Languages</span>
+                    <span class="metric-label">English, Portuguese (Native), and Spanish — applied in bilingual NLP</span>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Flagship Portfolio Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">Flagship Repository</p>
+                    <h2>US–Brazil Macroeconomic Modeling Suite</h2>
+                </div>
+                <div class="section-links">
+                    <a href="https://github.com/lubsfe/US-Brazil-Macro-Models" target="_blank" rel="noopener" class="text-link">GitHub Repo &nearr;</a>
+                    <a href="https://lucasfreires.dev/US-Brazil-Macro-Models/" target="_blank" rel="noopener" class="text-link">Live Documentation &nearr;</a>
+                </div>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+                <button class="filter-btn active" data-filter="all">All Modules (5)</button>
+                <button class="filter-btn" data-filter="python">Python &amp; ML</button>
+                <button class="filter-btn" data-filter="r">R &amp; Econometrics</button>
+                <button class="filter-btn" data-filter="sql">SQL &amp; Data Engineering</button>
+            </div>
+
+            <div class="project-grid">
+                <!-- Module 5: SQL Data Warehouse -->
+                <article class="project-card featured" data-tags="python sql">
+                    <div class="card-media" data-chart="assets/charts/us_brazil_macro_warehouse_dashboard.png" data-caption="Cross-Border Macro SQL Warehouse — 3-Panel Analytical Dashboard">
+                        <img src="assets/charts/us_brazil_macro_warehouse_dashboard.png" alt="3-panel macroeconomic dashboard from SQLite warehouse" loading="lazy" />
+                        <span class="zoom-badge">Click to expand</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="tag">SQL (3NF)</span>
+                            <span class="tag">Python ETL</span>
+                            <span class="tag">FRED / BCB / WDI</span>
+                        </div>
+                        <h3>Cross-Border Macroeconomic SQL Data Warehouse</h3>
+                        <p>
+                            Normalized SQLite warehouse (<code>schema.sql</code>) and idempotent Python ETL ingesting <strong>26,195 live observations</strong> across 16 indicators. Features analytical window-function queries (<code>LAG</code>, <code>NTILE</code>, rolling averages) powering a 3-panel comparative dashboard.
+                        </p>
+                        <div class="card-footer">
+                            <a href="https://github.com/lubsfe/US-Brazil-Macro-Models/tree/main/macro_sql_warehouse" target="_blank" rel="noopener">View Module Code &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Module 3: USD/BRL Walk-Forward ML -->
+                <article class="project-card" data-tags="python">
+                    <div class="card-media" data-chart="assets/charts/usd_brl_drivers_and_forecast.png" data-caption="USD/BRL Walk-Forward ML Backtest vs. Meese-Rogoff Random Walk">
+                        <img src="assets/charts/usd_brl_drivers_and_forecast.png" alt="USD/BRL walk-forward backtest chart" loading="lazy" />
+                        <span class="zoom-badge">Click to expand</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="tag">Python</span>
+                            <span class="tag">statsmodels</span>
+                            <span class="tag">scikit-learn</span>
+                        </div>
+                        <h3>USD/BRL Exchange Rate Modeling &amp; Walk-Forward Backtest</h3>
+                        <p>
+                            6-file modular pipeline testing contemporaneous vs. 1-month lagged macro drivers using ADF stationarity tests and Newey-West HAC regressions. Expanding-window Ridge regression achieved <strong>55.8% directional accuracy</strong> against a Meese-Rogoff random walk benchmark.
+                        </p>
+                        <div class="card-footer">
+                            <a href="https://github.com/lubsfe/US-Brazil-Macro-Models/tree/main/usd_brl_modeling" target="_blank" rel="noopener">View Module Code &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Module 2: Bilingual Central Bank Sentiment -->
+                <article class="project-card" data-tags="python">
+                    <div class="card-media" data-chart="assets/charts/fomc_copom_sentiment_chart.png" data-caption="FOMC (English) vs. COPOM (Portuguese) Hawkish/Dovish Sentiment Correlation">
+                        <img src="assets/charts/fomc_copom_sentiment_chart.png" alt="FOMC and COPOM sentiment correlation chart" loading="lazy" />
+                        <span class="zoom-badge">Click to expand</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="tag">Python</span>
+                            <span class="tag">Bilingual NLP</span>
+                            <span class="tag">FOMC / COPOM</span>
+                        </div>
+                        <h3>Bilingual Central Bank Sentiment Pipeline</h3>
+                        <p>
+                            Custom domain-lexicon NLP pipeline scoring 40 Federal Reserve (English) and Banco Central do Brasil COPOM (Portuguese) policy statements against subsequent rate decisions (<strong>r = 0.702</strong> COPOM; <strong>r = 0.483</strong> FOMC).
+                        </p>
+                        <div class="card-footer">
+                            <a href="https://github.com/lubsfe/US-Brazil-Macro-Models/tree/main/central_bank_sentiment" target="_blank" rel="noopener">View Module Code &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Module 4: US-Brazil Inequality & Labor Dynamics -->
+                <article class="project-card" data-tags="r">
+                    <div class="card-media" data-chart="assets/charts/us_brazil_inequality_labor_dynamics.png" data-caption="US–Brazil Gini Trajectories, Gender LFPR Gaps & Indexed Real Wages (2012 = 100)">
+                        <img src="assets/charts/us_brazil_inequality_labor_dynamics.png" alt="US-Brazil inequality and labor dynamics ggplot2 multi-panel chart" loading="lazy" />
+                        <span class="zoom-badge">Click to expand</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="tag">R</span>
+                            <span class="tag">tidyverse</span>
+                            <span class="tag">ggplot2 / patchwork</span>
+                        </div>
+                        <h3>US–Brazil Income Inequality &amp; Labor Dynamics</h3>
+                        <p>
+                            6-file modular R pipeline comparing multi-decade Gini trajectories, top-to-bottom income ratios, gender labor force participation gaps, and indexed quarterly real wages (<code>2012 = 100</code>) across both economies.
+                        </p>
+                        <div class="card-footer">
+                            <a href="https://github.com/lubsfe/US-Brazil-Macro-Models/tree/main/inequality_labor_dynamics" target="_blank" rel="noopener">View Module Code &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Module 1: Policy Rate Transmission -->
+                <article class="project-card" data-tags="python">
+                    <div class="card-media" data-chart="assets/charts/fedfunds_selic_transmission.png" data-caption="Fed Funds vs. Selic Policy Rate Pass-Through & Spread Behavior">
+                        <img src="assets/charts/fedfunds_selic_transmission.png" alt="Fed Funds vs Selic regression chart" loading="lazy" />
+                        <span class="zoom-badge">Click to expand</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="tag">Python</span>
+                            <span class="tag">OLS Econometrics</span>
+                            <span class="tag">FRED / BCB SGS</span>
+                        </div>
+                        <h3>Policy Rate Transmission (Fed Funds vs. Selic)</h3>
+                        <p>
+                            Econometric OLS regression pipeline quantifying interest rate pass-through, sovereign rate spreads, and monetary cycle asymmetries between the US Federal Reserve and the Central Bank of Brazil.
+                        </p>
+                        <div class="card-footer">
+                            <a href="https://github.com/lubsfe/US-Brazil-Macro-Models/blob/main/fedfunds_selic_regression.py" target="_blank" rel="noopener">View Module Code &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Stack Section -->
+    <section id="stack" class="section section-alt">
+        <div class="container">
+            <p class="eyebrow">Capabilities</p>
+            <h2>Technical Stack &amp; Quantitative Methods</h2>
+            <div class="stack-grid">
+                <div class="stack-card">
+                    <h3>Python &amp; Econometrics</h3>
+                    <p><code>pandas</code>, <code>numpy</code>, <code>statsmodels</code>, <code>scikit-learn</code>, <code>matplotlib</code>, <code>requests</code>, <code>beautifulsoup4</code>. Stationarity testing (ADF), HAC standard errors, expanding-window validation, and domain NLP.</p>
+                </div>
+                <div class="stack-card">
+                    <h3>R &amp; Statistical Graphics</h3>
+                    <p><code>tidyverse</code>, <code>ggplot2</code>, <code>patchwork</code>, <code>jsonlite</code>, <code>scales</code>. Publication-grade multi-panel visualizations, index normalization, and cross-country panel comparisons.</p>
+                </div>
+                <div class="stack-card">
+                    <h3>SQL &amp; Data Engineering</h3>
+                    <p>3NF relational schema design, SQLite, DDL/views, CTEs, and window functions (<code>LAG</code>, <code>RANK</code>, <code>NTILE</code>, <code>FIRST_VALUE</code>). Idempotent ETL pipelines pulling live API data.</p>
+                </div>
+                <div class="stack-card">
+                    <h3>Web &amp; Financial Modeling</h3>
+                    <p>HTML5, CSS3, JavaScript, GitHub Pages, custom DNS management, Excel DCF valuation with sensitivity tables, and corporate finance modeling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background / Education -->
+    <section id="about" class="section">
+        <div class="container about-grid">
+            <div>
+                <p class="eyebrow">Academic &amp; Leadership Profile</p>
+                <h2>Bridging quantitative modeling with cross-border economic context.</h2>
+                <p>
+                    I am a junior at <strong>Lake Forest College</strong> (May 2027, GPA 3.6/4.0) pursuing a dual major in <strong>Economics and Data Science (Computer Science Track)</strong> with a minor in Spanish, alongside exchange coursework in European Economy and International Business at <strong>Universidad Autónoma de Barcelona (UAB)</strong>.
+                </p>
+                <p>
+                    On campus, I serve as a Student Senator Representative on the <strong>Student Activity Finance Board (SAFB)</strong>, adjudicating a ~$200,000 annual budget across 50+ student organizations, and hold membership in <strong>Omicron Delta Epsilon</strong> (International Economics Honor Society)[cite: 2].
+                </p>
+            </div>
+            <div class="edu-list">
+                <div class="edu-item">
+                    <span class="edu-date">Expected May 2027</span>
+                    <h3>Lake Forest College</h3>
+                    <p>B.A. in Economics &amp; Data Science (CS Track) &bull; Presidential &amp; Davis UWC Scholar</p>
+                </div>
+                <div class="edu-item">
+                    <span class="edu-date">Spring 2026</span>
+                    <h3>Universidad Autónoma de Barcelona (UAB)</h3>
+                    <p>Study Abroad Program &bull; European Economy &amp; International Business</p>
+                </div>
+                <div class="edu-item">
+                    <span class="edu-date">2024 – 2026</span>
+                    <h3>Finance &amp; Quant Simulations</h3>
+                    <p>JPMorgan Chase Quantitative Research &bull; Bank of America Investment Banking (DCF)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container contact-box">
+            <div>
+                <p class="eyebrow">Get in Touch</p>
+                <h2>Open to Economics, Data Science &amp; Quantitative Analyst roles.</h2>
+                <p>Reach out directly via email or explore my repositories and full resume below.</p>
+            </div>
+            <div class="contact-actions">
+                <a href="mailto:lucas@lucasfreires.me" class="btn btn-primary">lucas@lucasfreires.me</a>
+                <button id="copy-email-btn" class="btn btn-secondary" data-email="lucas@lucasfreires.me">Copy Email</button>
+                <a href="https://github.com/lubsfe" target="_blank" rel="noopener" class="btn btn-secondary">GitHub (@lubsfe)</a>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <span>&copy; 2026 Lucas Freires de Almeida</span>
+        <span>Hosted on GitHub Pages &bull; lucasfreires.dev</span>
+    </div>
+</footer>
+
+<!-- Lightbox Modal for Charts -->
+<div id="chart-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+        <button id="modal-close" class="modal-close" aria-label="Close chart preview">&times;</button>
+        <img id="modal-img" src="" alt="" />
+        <p id="modal-caption"></p>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
