@@ -46,7 +46,10 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.card-media').forEach((media) => {
         media.addEventListener('click', () => {
             const src = media.dataset.chart;
-            const caption = media.dataset.caption || '';
+            const captionKey = media.dataset.captionKey;
+            const caption = (captionKey && window.getTranslation)
+                ? window.getTranslation(captionKey)
+                : (media.dataset.caption || '');
             if (src) openModal(src, caption);
         });
     });
@@ -66,10 +69,13 @@ document.addEventListener('DOMContentLoaded', () => {
             const email = copyBtn.dataset.email;
             try {
                 await navigator.clipboard.writeText(email);
-                const originalText = copyBtn.textContent;
-                copyBtn.textContent = 'Copied!';
+                copyBtn.textContent = window.getTranslation
+                    ? window.getTranslation('contact.copied')
+                    : 'Copied!';
                 setTimeout(() => {
-                    copyBtn.textContent = originalText;
+                    copyBtn.textContent = window.getTranslation
+                        ? window.getTranslation('contact.copyBtn')
+                        : 'Copy Email';
                 }, 2000);
             } catch {
                 window.location.href = `mailto:${email}`;
